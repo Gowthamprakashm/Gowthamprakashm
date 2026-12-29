@@ -4,7 +4,7 @@
 
 I build async, code-only AI + automation systems — and write the books I wished existed for Java teams shipping GenAI to production.
 
-> 📚 16 books on Amazon KDP · December royalties ₹2,962 · Paperback = 60% of money · Readers in US 🇺🇸 Sweden 🇸🇪 Germany 🇩🇪
+> 📚 16 books on Amazon KDP · Enterprise AI, MCP, RAG, private LLMs and Java workbooks
 
 ---
 
